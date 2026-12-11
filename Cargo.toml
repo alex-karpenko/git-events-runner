@@ -9,7 +9,7 @@ name = "git-events-runner"
 readme = "README.md"
 repository = "https://github.com/alex-karpenko/git-events-runner"
 rust-version = "1.100"
-version = "0.6.0"
+version = "0.6.1"
 
 [[bin]]
 doc = false
@@ -72,7 +72,7 @@ tower_governor = { version = "0.8.0", features = ["tracing"] }
 base64 = "0.23.1"
 dtor = "1.0.6"
 insta = { version = "1.49.0", features = ["glob", "ron", "redactions", "filters", "yaml"] }
-rcgen = { version = "0.14.5", features = ["pem", "ring"], default-features = false }
+rcgen = { version = "0.14.5", features = ["pem", "aws_lc_rs"], default-features = false }
 reqwest = "0.13.5"
 rstest = "0.29.0"
 rstest_reuse = "0.7.1"
