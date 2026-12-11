@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.6.1] - 2026-12-11
+### Details
+#### Fixed
+- Vendor gitea test container and update testcontainers to 0.28
+- Update vulnerable dependencies
+
 ## [0.6.0] - 2026-11-27
 ### Details
 #### Breaking changes
@@ -231,6 +237,7 @@ All notable changes to this project will be documented in this file.
 ## New Contributors
 * @alex-karpenko made their first contribution
 
+[0.6.1]: https://github.com/alex-karpenko/git-events-runner/compare/v0.6.0..v0.6.1
 [0.6.0]: https://github.com/alex-karpenko/git-events-runner/compare/v0.5.0..v0.6.0
 [0.5.0]: https://github.com/alex-karpenko/git-events-runner/compare/v0.4.15..v0.5.0
 [0.4.15]: https://github.com/alex-karpenko/git-events-runner/compare/v0.4.13..v0.4.15
