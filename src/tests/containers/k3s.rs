@@ -108,7 +108,7 @@ impl K3s {
 
     pub async fn get_client(container: &ContainerAsync<K3s>) -> anyhow::Result<kube::Client> {
         if CryptoProvider::get_default().is_none() {
-            rustls::crypto::ring::default_provider()
+            rustls::crypto::aws_lc_rs::default_provider()
                 .install_default()
                 .expect("Error initializing rustls provider");
         }
